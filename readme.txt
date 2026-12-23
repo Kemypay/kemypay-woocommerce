@@ -36,7 +36,7 @@ This plugin connects to KemyPay, the payment service that processes the payments
 * The customer is then sent to the KemyPay payment page on `https://kemypay.com`, where they pay.
 * KemyPay calls back your store (`/?wc-api=kemypay`) with signed webhooks.
 
-Service: https://kemypay.com — Documentation: https://docs.kemypay.com — Terms and privacy: https://kemypay.com
+Service: https://kemypay.com — Documentation: https://docs.kemypay.com — Terms of service: https://kemypay.com/en/terms — Privacy policy: https://kemypay.com/en/privacy
 
 == Installation ==
 
