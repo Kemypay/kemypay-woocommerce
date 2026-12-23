@@ -12,6 +12,7 @@ function kemypay_test_state( $key, $default = null ) {
 function __( $text, $domain = 'default' ) { return $text; }
 function esc_html__( $text, $domain = 'default' ) { return htmlspecialchars( $text, ENT_QUOTES ); }
 function esc_html( $text ) { return htmlspecialchars( (string) $text, ENT_QUOTES ); }
+function map_deep( $value, $callback ) { if ( is_array( $value ) ) { foreach ( $value as $k => $v ) { $value[ $k ] = map_deep( $v, $callback ); } return $value; } return is_scalar( $value ) ? call_user_func( $callback, $value ) : $value; }
 function esc_attr( $text ) { return htmlspecialchars( (string) $text, ENT_QUOTES ); }
 function esc_url( $url ) { return (string) $url; }
 function sanitize_text_field( $text ) { return trim( (string) $text ); }

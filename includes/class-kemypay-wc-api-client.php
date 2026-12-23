@@ -223,16 +223,17 @@ class KemyPay_WC_Api_Client {
 
 		$error = null !== $envelope && isset( $envelope['error'] ) && is_array( $envelope['error'] ) ? $envelope['error'] : null;
 		if ( null !== $error && isset( $error['code'] ) && is_string( $error['code'] ) && '' !== $error['code'] ) {
+			// Every value that comes from the API is escaped: the message can be shown in the admin or at checkout.
 			throw KemyPay_WC_Api_Exception::from_api_error(
-				$error['code'],
-				isset( $error['message'] ) && is_string( $error['message'] ) ? $error['message'] : 'The request was refused.',
-				$status,
-				$id,
-				isset( $error['details'] ) && is_array( $error['details'] ) ? $error['details'] : array()
+				esc_html( $error['code'] ),
+				esc_html( isset( $error['message'] ) && is_string( $error['message'] ) ? $error['message'] : 'The request was refused.' ),
+				(int) $status,
+				esc_html( $id ),
+				isset( $error['details'] ) && is_array( $error['details'] ) ? map_deep( $error['details'], 'esc_html' ) : array()
 			);
 		}
 
-		throw KemyPay_WC_Api_Exception::from_api_error( 'API_ERROR', sprintf( 'Unexpected answer from KemyPay (HTTP %d).', $status ), $status, $id, array() );
+		throw KemyPay_WC_Api_Exception::from_api_error( 'API_ERROR', sprintf( 'Unexpected answer from KemyPay (HTTP %d).', (int) $status ), (int) $status, esc_html( $id ), array() );
 	}
 
 	/**
@@ -265,10 +266,10 @@ class KemyPay_WC_Api_Client {
 				? 'Check the connection and try again.'
 				: 'The call may or may not have reached KemyPay: it is safe to try again, the same order reference returns the same session.';
 			throw new KemyPay_WC_Connection_Exception(
-				( $timed_out ? 'No answer from KemyPay in time. ' : 'Could not reach KemyPay. ' ) . $hint . ' (' . $message . ')',
+				esc_html( ( $timed_out ? 'No answer from KemyPay in time. ' : 'Could not reach KemyPay. ' ) . $hint . ' (' . $message . ')' ),
 				$timed_out ? 'TIMEOUT' : 'NETWORK_ERROR',
 				0,
-				$headers['X-Request-ID']
+				esc_html( $headers['X-Request-ID'] )
 			);
 		}
 		return array(

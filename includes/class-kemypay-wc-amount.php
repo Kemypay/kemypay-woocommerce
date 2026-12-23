@@ -58,7 +58,7 @@ final class KemyPay_WC_Amount {
 		$fraction = isset( $parts[2] ) ? rtrim( $parts[2], '0' ) : '';
 		$decimals = self::decimals( $currency );
 		if ( strlen( $fraction ) > $decimals ) {
-			throw new KemyPay_WC_Invalid_Argument_Exception( sprintf( 'The order total has more decimals than %s allows (%d).', strtoupper( (string) $currency ), $decimals ) );
+			throw new KemyPay_WC_Invalid_Argument_Exception( sprintf( 'The order total has more decimals than %s allows (%d).', esc_html( strtoupper( (string) $currency ) ), (int) $decimals ) );
 		}
 		if ( '0' === $integer && '' === $fraction ) {
 			throw new KemyPay_WC_Invalid_Argument_Exception( 'The order total must be greater than zero.' );
