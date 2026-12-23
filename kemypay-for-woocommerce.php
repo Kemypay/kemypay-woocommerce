@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:          KemyPay for WooCommerce
- * Plugin URI:           https://kemypay.com
+ * Plugin URI:           https://github.com/Kemypay/kemypay-woocommerce
  * Description:          Get paid in crypto by customers anywhere in the world, and by mobile money where that is how they pay. Customers pay on a secure KemyPay page, in 38 languages.
  * Version:              0.1.0
  * Author:               KemyPay Team
