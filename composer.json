@@ -1,0 +1,32 @@
+{
+    "name": "kemypay/kemypay-woocommerce",
+    "description": "Official KemyPay payment gateway for WooCommerce: get paid in crypto worldwide and by mobile money, on a secure hosted payment page.",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "keywords": ["kemypay", "woocommerce", "wordpress", "payments", "crypto", "usdt", "usdc", "mobile money", "checkout"],
+    "homepage": "https://kemypay.com",
+    "support": {
+        "email": "hi@kemypay.com",
+        "docs": "https://docs.kemypay.com",
+        "issues": "https://github.com/Kemypay/kemypay-woocommerce/issues",
+        "source": "https://github.com/Kemypay/kemypay-woocommerce"
+    },
+    "authors": [
+        { "name": "KemyPay Team", "email": "hi@kemypay.com", "homepage": "https://kemypay.com" }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "autoload-dev": {
+        "psr-4": { "KemyPay\\WooCommerce\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

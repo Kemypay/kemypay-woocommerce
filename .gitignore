@@ -1,0 +1,6 @@
+/vendor/
+/build/
+/.phpunit.result.cache
+/.phpunit.cache/
+.DS_Store
+/OPEN_QUESTIONS.md

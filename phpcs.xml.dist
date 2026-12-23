@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<ruleset name="KemyPay for WooCommerce">
+	<description>WordPress Coding Standards, with three documented exceptions.</description>
+	<file>kemypay-for-woocommerce.php</file>
+	<file>includes</file>
+	<arg name="extensions" value="php"/>
+	<config name="minimum_wp_version" value="6.5"/>
+	<config name="testVersion" value="7.4-"/>
+
+	<rule ref="WordPress">
+		<!-- Exception messages are never printed: they are logged (masked) or turned into a generic customer notice. -->
+		<exclude name="WordPress.Security.EscapeOutput.ExceptionNotEscaped"/>
+		<!-- The sniff counts only the throw statements written in the function body, not the exceptions of the calls. -->
+		<exclude name="Squiz.Commenting.FunctionCommentThrowTag.WrongNumber"/>
+	</rule>
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="kemypay-for-woocommerce"/>
+			</property>
+		</properties>
+	</rule>
+	<!-- The small typed error classes live together in one file. -->
+	<rule ref="Generic.Files.OneObjectStructurePerFile">
+		<exclude-pattern>includes/class-kemypay-wc-exceptions\.php</exclude-pattern>
+	</rule>
+	<rule ref="WordPress.Files.FileName.InvalidClassFileName">
+		<exclude-pattern>includes/class-kemypay-wc-exceptions\.php</exclude-pattern>
+	</rule>
+</ruleset>

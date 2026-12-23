@@ -1,0 +1,234 @@
+# Copyright (C) 2026 Kemite Group, LLC
+# This file is distributed under the MIT license.
+msgid ""
+msgstr ""
+"Project-Id-Version: KemyPay for WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: hi@kemypay.com\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: kemypay-for-woocommerce\n"
+
+#: kemypay-for-woocommerce.php:70
+msgid "Settings"
+msgstr ""
+
+#: includes/class-kemypay-wc-blocks-support.php:68 includes/class-kemypay-wc-gateway.php:64 assets/js/kemypay-blocks.js
+msgid "Crypto or mobile money"
+msgstr ""
+
+#: includes/class-kemypay-wc-checkout.php:90
+msgid "KemyPay payment session %1$s created (%2$s mode). The customer was sent to the KemyPay payment page."
+msgstr ""
+
+#: includes/class-kemypay-wc-checkout.php:110
+msgid "Order #%s"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:30
+msgid "KemyPay"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:31
+msgid "Get paid in crypto by customers anywhere in the world, and by mobile money where that is how they pay. Customers pay on a secure KemyPay page, in their own language."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:55
+msgid "Enable"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:57
+msgid "Accept crypto and mobile money with KemyPay"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:61
+msgid "Title"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:63
+msgid "What the customer sees at checkout."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:68
+msgid "Description"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:70
+msgid "Shown under the title at checkout."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:71
+msgid "Pay with USDT, USDC, BTC, ETH and more from any wallet, or by mobile money. You will finish on a secure KemyPay page."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:75
+msgid "Payment methods"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:79
+msgid "Crypto (worldwide)"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:80 assets/js/kemypay-blocks.js
+msgid "Mobile money"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:83
+msgid "Keep both to let the customer choose. Crypto is offered for amounts of at least 1 USD; mobile money when an operator takes the order currency."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:86
+msgid "API keys and webhook"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:89
+msgid "Find your keys in your KemyPay space, Developers → API keys. Then add this webhook URL in Developers → Webhooks, tick the payment_session.* events and paste the signing secret below: %s"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:92
+msgid "Test mode"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:94
+msgid "Use the test keys (no real money moves)"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:96
+msgid "Test sessions show a \"Test mode\" banner on the payment page."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:99
+msgid "Test secret key"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:105
+msgid "Test webhook signing secret"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:111
+msgid "Live secret key"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:115
+msgid "Live payments need a business verified by the KemyPay team. If the IP allowlist of the key is on, add the IP address of this server to it."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:118
+msgid "Live webhook signing secret"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:124
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:128
+msgid "Payment page language"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:131
+msgid "The customer's browser language (recommended)"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:132
+msgid "The language of this store"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:135
+msgid "The payment page speaks 38 languages, and the customer can always change it."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:138
+msgid "Customer email"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:140
+msgid "Send the billing email to KemyPay for the payment receipt"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:144
+msgid "Reference prefix"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:147
+msgid "Added before the order number in the KemyPay reference. Keep it unique if several stores share one KemyPay account."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:151
+msgid "Debug log"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:153
+msgid "Log events in WooCommerce → Status → Logs (keys and secrets are never logged)"
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:177
+msgid "%s: this is a publishable key (pk_…). Paste the secret key (sk_…)."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:179
+msgid "%s does not have the expected format. Copy it again from your KemyPay space."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:212
+msgid "KemyPay could not open the payment page (%s). See WooCommerce → Status → Logs, source \"kemypay\"."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:213
+msgid "This payment method is not available for this order right now. Please try again in a moment or choose another payment method."
+msgstr ""
+
+#: includes/class-kemypay-wc-gateway.php:244
+msgid "Thank you! We are confirming your payment. You will receive an email as soon as it is confirmed: crypto payments can take a few minutes."
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:140
+msgid "KemyPay: a mobile money attempt failed for session %1$s (%2$s). The customer can try again."
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:148
+msgid "KemyPay: payment session %1$s %2$s without payment. A payment that still arrives will be recorded."
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:150
+msgid "expired"
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:150
+msgid "was cancelled"
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:181
+msgid "KemyPay: a second payment was received for this already paid order (session %1$s, %2$s). Check it in your KemyPay space and settle it with the customer."
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:202
+msgid "KemyPay: session %1$s is completed but does not match this order (%2$s). The order was NOT marked paid: check the payment in your KemyPay space."
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:210
+msgid "KemyPay: payment received by %1$s (session %2$s)."
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:212
+msgid "The customer sent more crypto than the amount due: the difference is in your KemyPay balance."
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:298
+msgid "crypto"
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:298
+msgid "mobile money"
+msgstr ""
+
+#: includes/class-kemypay-wc-webhook-handler.php:299
+msgid "(test mode, no real money)"
+msgstr ""
+
+#: assets/js/kemypay-blocks.js
+msgid "Crypto"
+msgstr ""
+
+#: assets/js/kemypay-blocks.js
+msgid "Test mode: no real money moves."
+msgstr ""

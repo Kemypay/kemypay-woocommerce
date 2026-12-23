@@ -1,0 +1,28 @@
+# A local WooCommerce store to try KemyPay for WooCommerce in test mode.
+# Usage: see examples/README.md.
+services:
+  db:
+    image: mariadb:11.4.14
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: wordpress
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+    volumes:
+      - db:/var/lib/mysql
+
+  wordpress:
+    image: wordpress:7.2.0-php8.3-apache
+    depends_on: [db]
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DB_NAME: wordpress
+    volumes:
+      - ../..:/var/www/html/wp-content/plugins/kemypay-for-woocommerce:ro
+
+volumes:
+  db:
