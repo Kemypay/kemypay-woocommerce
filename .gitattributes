@@ -10,3 +10,4 @@
 /README.md export-ignore
 /OPEN_QUESTIONS.md export-ignore
 /phpcs.xml.dist export-ignore
+/.wordpress-org export-ignore
